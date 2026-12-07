@@ -5,19 +5,19 @@ aliases = ["/fellowship/2027"]
 
 **The Gem Fellowship** is a grant partnership between [gem.coop](https://gem.coop) and [Contributed Systems](https://contribsys.com), the company behind Sidekiq Pro and Sidekiq Enterprise.
 
-Each year, individual Ruby developers can submit applications during the month of December, proposing projects for funding. In January, [gem.coop](https://gem.coop) members select proposals to fund with $2,500 to $25,000 USD.
+Each year, individual Ruby developers can submit applications during the month of December, proposing projects for funding. In January, [gem.coop](https://gem.coop) members select proposals to fund with $2,500 to $20,000 USD.
 
-## Sponsor the Gem Fellowship for 2027
+## Apply to the Gem Fellowship
+
+[Apply for a 2027 Gem Fellowship by Dec 31, 2026](https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform).
+
+## Sponsor the Gem Fellowship
 
 [Learn more about sponsoring the 2027 Gem Fellowship](/fellowship/sponsor).
 
-## Apply to the Gem Fellowship for 2027
+## Past Gem Fellowships
 
-Applications for Fellowships in 2027 will open on <b>December 1, 2026</b>.
-
-## Gem Fellowships in 2026
-
-Read [the Gem Fellowship announcement](/updates/gem-fellowship), then [about the 2026 Gem Fellows](/updates/2026-fellowship/).
+<b>2026:</b> Read [the Gem Fellowship announcement](/updates/gem-fellowship), then [about the 2026 Gem Fellows](/updates/2026-fellowship/).
 
 ## FAQ
 
